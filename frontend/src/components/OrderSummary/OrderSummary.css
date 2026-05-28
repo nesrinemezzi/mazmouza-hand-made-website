@@ -1,0 +1,144 @@
+.order-summary{
+    width: 50%;
+    background-color: rgba(217, 217, 217, 0.3);
+    padding: 50px 50px 50px 70px ;
+    border-right: solid 0.2px rgb(187, 186, 186);
+    
+
+}
+.cart-summary-item{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    margin-bottom: 15px;
+    width: 90%;
+    
+ 
+}
+.cart-summary-item-image-box{
+position: relative;
+width: 70px;
+
+
+}
+.cart-summary-item-image {
+  width: 70px;
+  border: solid 5px white ;
+  border-radius: 20px;
+}
+
+.cart-summary-qty {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #000;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  min-width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  padding: 0 6px;
+  border: 2px solid white;
+}
+.cart-summary-item-info{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    font-weight: 300;
+    font-size: 15px;
+
+}
+.cart-summary-top-info{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.cart-summary-bottom{
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    width: 90%;
+    
+    
+}
+.subtotal, .shipping, .total{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.total{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+
+.summary-toggle {
+  display: none;
+}
+
+
+.summary-content {
+  display: block;
+}
+@media (max-width: 768px) {
+
+  .order-summary {
+    width: 100%;
+    padding: 15px;
+    background: white;
+    border-bottom: 1px solid #eee;
+  }
+
+  .summary-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .summary-left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-weight: 500;
+  }
+
+  .summary-total {
+    font-weight: 500;
+  }
+
+  
+  .summary-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s ease;
+  }
+
+  .summary-content.open {
+    max-height: 1000px;
+    margin-top: 15px;
+     padding: 15px;
+  }
+  .order-summary{
+    width: 100%;
+    background-color: rgba(217, 217, 217, 0.3);
+    padding: 15px;
+}
+.cart-summary-item{
+    width: 100%;}
+.cart-summary-top-info{
+    flex-direction: column;
+}
+.cart-summary-bottom{
+    width: 100%;
+}
+    
+
+
+}
